@@ -1,0 +1,17 @@
+FT RID QT WT ST AT TID LID
+7 33 2 2 4 4 1 2
+
+Requests: 3 (NR: 3, SR: 0, UR: 0)
+Completed: 1 (NR: 1, SR: 0, UR: 0)
+Cancelled: 2
+Locations: 2
+Location 1: 1
+Location 2: 2
+Technicians: 1 (ST: 0, GT: 1)
+Busy Time ID 1: 6
+Total Busy Time: 6
+Simulation Time: 7
+Average Waiting Time: 2.00
+Average Resolution Time: 5.00
+Average Busy Time: 6.00
+Utilization: 85.71%
