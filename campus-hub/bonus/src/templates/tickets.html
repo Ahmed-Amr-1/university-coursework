@@ -1,0 +1,3 @@
+{% extends 'account_base.html' %}{% block body %}
+<h1>My tickets</h1>{% for e in events %}<p><a href="/events/{{ e.event_id }}">{{ e.title }}</a> · {{ e.start_date }}</p>{% else %}<p>No active tickets.</p>{% endfor %}
+{% endblock %}

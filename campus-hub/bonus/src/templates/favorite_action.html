@@ -1,0 +1,9 @@
+{% if event.event_id in favorite_ids %}
+    <a href="/favorites">Saved to Favorites</a>
+{% else %}
+    <form method="post" action="{{ url_for('events.save_favorite', event_id=event.event_id) }}">
+        <input type="hidden" name="page_key" value="{{ session.page_key }}">
+        <input type="hidden" name="token" value="{{ token }}">
+        <button type="submit">Add to Favorites</button>
+    </form>
+{% endif %}

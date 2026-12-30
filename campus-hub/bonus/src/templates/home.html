@@ -1,0 +1,7 @@
+{% extends 'account_base.html' %}{% block body %}
+<h1>Campus Hub</h1><p>Explore university events, manage your tickets and follow clubs.</p>
+<p><a href="/events">Explore events</a> · <a href="/calendar">Calendar</a></p>
+{% if session.get("user_id") %}<p><a href="/profile">Open my dashboard</a> · <a href="/my-tickets">Tickets</a> · <a href="/feedback">Feedback</a> · <a href="/favorites">Favorites</a></p>
+<p><a href="/clubs/create">Propose a club</a></p>
+{% else %}<p><a href="/login">Log in</a> · <a href="/register">Create account</a></p>{% endif %}
+{% endblock %}
